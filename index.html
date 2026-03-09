@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+  </head>
+  <body>
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-white dark:bg-gray-900 shadow-md transition duration-300"
+    >
+      <div class="max-w-7xl mx-auto flex justify-between items-center p-6">
+        <h1 class="text-2xl font-bold text-black dark:text-white">
+          Amarachi Peculiar
+        </h1>
+
+        <!-- Desktop Links -->
+        <nav
+          class="hidden md:flex space-x-6 font-medium text-gray-800 dark:text-gray-200"
+        >
+          <a href="#home" class="hover:text-pink-500 transition">Home</a>
+          <a href="about.html" class="hover:text-pink-500 transition">About</a>
+          <a href="#projects" class="hover:text-pink-500 transition"
+            >Projects</a
+          >
+          <a href="#contact" class="hover:text-pink-500 transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center space-x-4">
+          <!-- Dark Mode Toggle -->
+          <button
+            id="themeToggle"
+            class="px-3 py-1 border rounded text-gray-800 dark:text-gray-200"
+          >
+            🌙
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button id="hamburger" class="md:hidden text-2xl">☰</button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobileMenu"
+        class="md:hidden hidden bg-white dark:bg-gray-900 px-6 py-4 space-y-4"
+      >
+        <a href="#home" class="block hover:text-pink-500 transition">Home</a>
+        <a href="about.html" class="block hover:text-pink-500 transition"
+          >About</a
+        >
+        <a href="#projects" class="block hover:text-pink-500 transition"
+          >Projects</a
+        >
+        <a href="#contact" class="block hover:text-pink-500 transition"
+          >Contact</a
+        >
+      </div>
+    </header>
+
+    <script>
+      // Dark Mode
+      const themeToggle = document.getElementById("themeToggle");
+      themeToggle.addEventListener("click", () => {
+        document.documentElement.classList.toggle("dark");
+      });
+
+      // Mobile Menu
+      const hamburger = document.getElementById("hamburger");
+      const mobileMenu = document.getElementById("mobileMenu");
+      hamburger.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+
+    <section
+      id="home"
+      class="relative h-screen flex items-center justify-center text-center bg-gray-100 dark:bg-gray-900 overflow-hidden"
+    >
+      <!-- Background Image -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b"
+          class="w-full h-full object-cover"
+          alt="Hero Background"
+        />
+      </div>
+
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Content -->
+      <div class="relative z-10 text-white px-6 animate-fadeIn">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4">
+          Hi, I’m Amarachi Peculiar
+        </h1>
+        <p class="text-lg md:text-2xl mb-6">
+          I build interactive websites & modern web apps
+        </p>
+        <a
+          href="#projects"
+          class="bg-pink-500 px-8 py-3 rounded-full font-semibold hover:bg-pink-600 transition"
+        >
+          See My Work
+        </a>
+      </div>
+    </section>
+
+    <style>
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fadeIn {
+        animation: fadeIn 1s ease-out forwards;
+      }
+    </style>
+  </body>
+</html>

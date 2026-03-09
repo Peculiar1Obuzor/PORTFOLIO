@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacts Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+  </head>
+  <body>
+    <section
+      id="contact"
+      class="py-24 bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12">Contact Me</h2>
+
+        <div class="md:flex md:gap-12">
+          <!-- Contact Form -->
+          <form
+            class="md:w-2/3 space-y-6 bg-gray-100 dark:bg-gray-800 p-8 rounded-xl shadow-lg"
+          >
+            <div>
+              <label class="block mb-2 font-semibold" for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-pink-500 dark:bg-gray-900 dark:text-white transition"
+              />
+            </div>
+
+            <div>
+              <label class="block mb-2 font-semibold" for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-pink-500 dark:bg-gray-900 dark:text-white transition"
+              />
+            </div>
+
+            <div>
+              <label class="block mb-2 font-semibold" for="message"
+                >Message</label
+              >
+              <textarea
+                id="message"
+                rows="5"
+                placeholder="Your Message"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-pink-500 dark:bg-gray-900 dark:text-white transition"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="bg-pink-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-pink-600 transition"
+            >
+              Send Message
+            </button>
+          </form>
+
+          <!-- Social Links -->
+          <div
+            class="md:w-1/3 mt-10 md:mt-0 flex flex-col items-center md:items-start gap-6"
+          >
+            <h3 class="text-2xl font-semibold mb-4">Or reach me on</h3>
+            <a
+              href="https://github.com/yourusername"
+              target="_blank"
+              class="flex items-center gap-2 text-gray-800 dark:text-gray-200 hover:text-pink-500 transition"
+            >
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.26.82-.577v-2.234c-3.338.724-4.033-1.61-4.033-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.745.082-.73.082-.73 1.205.085 1.84 1.238 1.84 1.238 1.07 1.834 2.809 1.304 3.495.997.108-.775.418-1.304.762-1.604-2.665-.305-5.466-1.334-5.466-5.933 0-1.31.467-2.381 1.235-3.222-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.403c1.02.004 2.046.138 3.003.403 2.29-1.552 3.296-1.23 3.296-1.23.654 1.653.243 2.873.12 3.176.77.841 1.234 1.912 1.234 3.222 0 4.61-2.803 5.625-5.475 5.922.43.372.823 1.102.823 2.222v3.293c0 .32.218.694.825.576C20.565 21.796 24 17.303 24 12c0-6.627-5.373-12-12-12z"
+                />
+              </svg>
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/public-profile/settings?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact-info%3B%2BsWrhxMvRSK%2B5pMAiXl7JA%3D%3D"
+              target="_blank"
+              class="flex items-center gap-2 text-gray-800 dark:text-gray-200 hover:text-blue-500 transition"
+            >
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4v16h-4V8zm7 0h3.6v2.3h.05c.5-.95 1.72-1.95 3.55-1.95 3.8 0 4.5 2.5 4.5 5.75V24h-4v-8c0-1.9-.03-4.35-2.65-4.35-2.65 0-3.05 2.06-3.05 4.2V24h-4V8z"
+                />
+              </svg>
+              LinkedIn
+            </a>
+            <a
+              href="mailto:amarachiobuzor@gmail.com"
+              class="flex items-center gap-2 text-gray-800 dark:text-gray-200 hover:text-green-500 transition"
+            >
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M0 4a2 2 0 012-2h20a2 2 0 012 2v16a2 2 0 01-2 2H2a2 2 0 01-2-2V4zm22 0H2v2l10 6 10-6V4zm0 4l-10 6L2 8v12h20V8z"
+                />
+              </svg>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
